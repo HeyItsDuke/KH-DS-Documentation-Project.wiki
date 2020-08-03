@@ -1,0 +1,1 @@
+Welcome to the Kingdom Hearts DS Documentation Project wiki. Here, all documentation on the file structure, contents, and modding guides will be added here as they are written.
